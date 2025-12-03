@@ -213,6 +213,8 @@ const AddProductForm: React.FC<AddProductFormProps> = ({ onProductAdded }) => {
             <button type="button" className="cancel-btn" onClick={() => setShowForm(false)}>
               Cancel
             </button>
+
+            
             
           </div>
         </form>
